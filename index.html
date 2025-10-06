@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balloon Tower Defense</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="header">
+            <div id="stats">
+                <div class="stat">
+                    <span class="label">Money:</span>
+                    <span id="money">100</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Lives:</span>
+                    <span id="lives">20</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Wave:</span>
+                    <span id="wave">1</span>
+                </div>
+            </div>
+            <div id="controls">
+                <button id="start-wave">Start Wave</button>
+                <button id="pause-game">Pause</button>
+            </div>
+        </div>
+        
+        <div id="game-area">
+            <canvas id="game-canvas" width="1000" height="700"></canvas>
+            <div id="tower-sidebar">
+                <h3>Towers</h3>
+                <div class="tower-option" data-type="basic">
+                    <div class="tower-icon">🔫</div>
+                    <div class="tower-info">
+                        <div class="tower-name">Basic Shooter</div>
+                        <div class="tower-cost">Cost: $50</div>
+                    </div>
+                </div>
+                <div class="tower-option" data-type="sniper">
+                    <div class="tower-icon">🎯</div>
+                    <div class="tower-info">
+                        <div class="tower-name">Sniper</div>
+                        <div class="tower-cost">Cost: $100</div>
+                    </div>
+                </div>
+                <div class="tower-option" data-type="area">
+                    <div class="tower-icon">💥</div>
+                    <div class="tower-info">
+                        <div class="tower-name">Area Damage</div>
+                        <div class="tower-cost">Cost: $150</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="upgrade-panel" class="hidden">
+            <h3>Upgrade Tower</h3>
+            <div id="upgrade-info"></div>
+            <button id="upgrade-btn">Upgrade ($<span id="upgrade-cost">0</span>)</button>
+            <button id="sell-btn">Sell ($<span id="sell-value">0</span>)</button>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
